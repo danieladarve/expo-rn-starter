@@ -1,0 +1,20 @@
+appId: com.yourcompany.expornstarter
+---
+- launchApp
+- assertVisible: "Welcome back"
+- tapOn: "Create Account"
+- assertVisible: "Create Account"
+- tapOn:
+    id: "Name"
+- inputText: "Test User"
+- tapOn:
+    id: "Email"
+- inputText: "newuser@example.com"
+- tapOn:
+    id: "Password"
+- inputText: "password123"
+- tapOn:
+    id: "Confirm Password"
+- inputText: "password123"
+- tapOn: "Create Account"
+- assertVisible: "Home"

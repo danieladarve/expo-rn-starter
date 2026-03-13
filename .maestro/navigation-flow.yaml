@@ -1,0 +1,11 @@
+appId: com.yourcompany.expornstarter
+---
+- launchApp
+# Assumes already authenticated
+- assertVisible: "Home"
+- tapOn: "Explore"
+- assertVisible: "Explore"
+- tapOn: "Profile"
+- assertVisible: "Sign Out"
+- tapOn: "Home"
+- assertVisible: "Home"
